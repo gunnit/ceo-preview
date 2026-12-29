@@ -1,128 +1,16 @@
 <!doctype html>
-<html lang="it">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="canonical" href="https://gunnit.github.io/ceo-preview/">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <meta property="og:title" content="Prima della crisi · Lorenza Franchetti">
-  <meta property="og:description" content="Tre indizi, una linea ferma e una decisione da prendere. Entra in fabbrica e prova il caso interattivo.">
-  <meta property="og:url" content="https://gunnit.github.io/ceo-preview/">
-  <meta property="og:type" content="book">
-  <meta property="og:locale" content="it_IT">
-  <meta property="og:image" content="https://gunnit.github.io/ceo-preview/assets/libro.webp">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
-  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="theme-color" content="#fcf8f0">
-  <meta name="description" content="Prima della crisi, di Lorenza Franchetti. Entra in fabbrica, segui tre indizi e prendi una decisione prima che la linea si fermi.">
-  <title>Prima della crisi · Lorenza Franchetti</title>
-  <link rel="icon" href="assets/icona.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
+  <title>Coming soon</title>
+  <style>
+    body { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center; background: #fcf8f0; color: #24231f; }
+    h1 { margin: 0; font: 400 clamp(2rem, 11vw, 8rem)/1.1 Georgia, serif; letter-spacing: -.055em; }
+    h1::after { content: "."; color: #ea5924; }
+  </style>
 </head>
-<body id="inizio">
-  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="book" viewBox="0 0 40 24">
-      <g fill="none" stroke="currentColor" stroke-width="2.15" stroke-linejoin="round">
-        <path d="M2 3q11 1.5 18 8 7-6.5 18-8M1 8q12 1 19 8 7-7 19-8"/>
-        <path d="M1.5 13.3Q12 14 20 20q8-6 18.5-6.7v7H1.5z"/>
-      </g>
-    </symbol>
-    <symbol id="arrow" viewBox="0 0 24 24">
-      <path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="cross" viewBox="0 0 24 24">
-      <path d="m5 5 14 14M5 19 19 5" fill="none" stroke="currentColor" stroke-width="1.8"/>
-    </symbol>
-  </svg>
-  <a class="skip" href="#caso">Vai al caso interattivo</a>
-  <main>
-    <section class="hero" aria-labelledby="headline">
-      <div class="photo">
-        <img src="assets/libro.webp" width="1536" height="1024" fetchpriority="high" alt="Copertina illustrativa di Prima della crisi. Una sfera arancione è in bilico sul primo gradino di una scala.">
-        <span>Copertina illustrativa</span>
-      </div>
-      <header class="header">
-        <a class="brand" href="#inizio"><svg aria-hidden="true"><use href="#book"/></svg>Prima della crisi</a>
-        <button type="button" class="menu" aria-label="Apri menu" aria-controls="menu" aria-expanded="false">
-          <svg viewBox="0 0 30 24" width="30" height="24" aria-hidden="true"><path d="M0 4h30M0 12h30M0 20h30" stroke="currentColor" stroke-width="1.6"/></svg>
-        </button>
-        <nav id="menu" aria-label="Navigazione principale">
-          <a href="#libro">Il libro</a>
-          <a href="#autrice">L’autrice</a>
-          <a class="btn outline" href="#caso">Prova il caso <svg class="arr ne" aria-hidden="true"><use href="#arrow"/></svg></a>
-        </nav>
-      </header>
-      <div class="intro">
-        <h1 id="headline">Che cosa si<br> ferma lunedì<br> se oggi<br> <em>non decidi?</em></h1>
-        <p>Il nuovo libro di Lorenza Franchetti sui segnali che un CEO può cogliere prima di una crisi.</p>
-        <div class="actions">
-          <a class="btn solid" href="#caso">Prova il caso <svg class="arr" aria-hidden="true"><use href="#arrow"/></svg></a>
-          <a class="link" href="#libro">Scopri il libro <svg class="arr down" aria-hidden="true"><use href="#arrow"/></svg></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="factory" id="caso" tabindex="-1" aria-labelledby="case-title">
-      <div class="scene">
-        <img loading="lazy" src="assets/fabbrica.webp" alt="Lo stabilimento, con il magazzino a sinistra, la linea 02 al centro e l’ufficio acquisti a vetri sulla destra." width="1536" height="1024">
-        <div id="hotspots" role="group" aria-label="Indizi nei tre reparti">
-          <button class="spot warehouse" type="button" data-clue="warehouse" aria-haspopup="dialog">
-            <span class="marker"></span><span class="callout">Magazzino</span>
-          </button>
-          <button class="spot machine" type="button" data-clue="machine" aria-haspopup="dialog">
-            <span class="marker"></span><span class="callout">Linea 02</span>
-          </button>
-          <button class="spot office" type="button" data-clue="office" aria-haspopup="dialog">
-            <span class="marker"></span><span class="callout">Ufficio acquisti</span>
-          </button>
-        </div>
-      </div>
-      <div class="scene-copy">
-        <p class="stamp">Brescia &nbsp;/&nbsp; Lunedì 07:40 &nbsp;/&nbsp; Caso simulato</p>
-        <h2 id="case-title">Gli ordini aumentano.<br>Perché la linea è ferma?</h2>
-        <div class="scene-row">
-          <p id="hint">Seleziona i tre reparti per ricostruire il caso.</p>
-          <button class="btn light" type="button" id="resume" hidden>Scopri chi deve firmare</button>
-          <span class="counter" aria-live="polite" aria-atomic="true" id="progress">0 / 3 indizi</span>
-        </div>
-        <noscript>Attiva JavaScript per provare il caso.</noscript>
-      </div>
-    </section>
-    <div class="notes">
-      <section id="libro" tabindex="-1" aria-labelledby="book-title">
-        <h2 id="book-title">Il libro</h2>
-        <p>Un cliente abituale salta due ordini. Chi se ne accorge per primo? E quando lo viene a sapere chi può intervenire?</p>
-        <p><em>Prima della crisi</em> propone sette indicatori per leggere insieme i numeri dell’azienda e i segnali di chi ci lavora. L’obiettivo è capire quale decisione prendere, chi deve agire e quanto tempo resta.</p>
-        <button class="link" type="button" data-panel="release" aria-haspopup="dialog">Avvisami all’uscita <svg class="arr ne" aria-hidden="true"><use href="#arrow"/></svg></button>
-      </section>
-      <section id="autrice" tabindex="-1" aria-labelledby="author-title">
-        <h2 id="author-title">L’autrice</h2>
-        <p>Lorenza Franchetti porta nel libro la sua esperienza nei risanamenti aziendali. Parte da situazioni quotidiane, come un ordine fermo in attesa di una firma, per mostrare dove si perde tempo prezioso.</p>
-        <p>Il caso della fabbrica è una simulazione con dati di fantasia. Puoi provarlo senza registrarti.</p>
-        <a class="link" href="#caso">Entra in fabbrica <svg class="arr up" aria-hidden="true"><use href="#arrow"/></svg></a>
-      </section>
-    </div>
-  </main>
-  <footer>
-    <a class="brand" href="#inizio"><svg aria-hidden="true"><use href="#book"/></svg>Prima della crisi</a>
-    <button type="button" class="qr-link" data-panel="share" aria-haspopup="dialog" aria-label="Mostra il codice QR del caso">
-      <span>QR del caso</span><img id="qr" src="assets/caso.png" width="84" height="84" alt="">
-    </button>
-  </footer>
-  <dialog id="panel" aria-labelledby="panel-title" aria-describedby="panel-body">
-    <div class="sheet">
-      <div class="sheet-top">
-        <span class="stamp" id="panel-tag"></span>
-        <button class="close" id="close" type="button" aria-label="Chiudi">
-          <svg width="26" height="26" aria-hidden="true"><use href="#cross"/></svg>
-        </button>
-      </div>
-      <h2 tabindex="-1" id="panel-title"></h2>
-      <div id="panel-body"></div>
-      <div class="choices" id="choices"></div>
-    </div>
-  </dialog>
-</body>
+<body><main><h1>Coming soon</h1></main></body>
 </html>
