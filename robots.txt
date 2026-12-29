@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gunnit.github.io/ceo-preview/sitemap.xml
